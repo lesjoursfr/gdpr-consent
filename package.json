@@ -49,43 +49,43 @@
 		"js-cookie": "^3.0.8"
 	},
 	"devDependencies": {
-		"@babel/core": "8.0.9",
-		"@babel/preset-env": "8.0.7",
+		"@babel/core": "8.1.9",
+		"@babel/preset-env": "8.1.5",
 		"@eslint/js": "10.0.1",
-		"@tsconfig/next": "2.0.6",
+		"@tsconfig/next": "2.0.7",
 		"@types/babel__core": "7.20.5",
 		"@types/babel__preset-env": "7.10.0",
 		"@types/facebook-js-sdk": "3.3.13",
 		"@types/fs-extra": "11.0.4",
 		"@types/js-cookie": "3.0.6",
-		"@types/node": "24.19.2",
+		"@types/node": "24.19.5",
 		"@types/webpack-env": "1.18.8",
 		"babel-loader": "10.1.1",
 		"css-loader": "7.1.5",
 		"cssnano": "9.9.0",
-		"eslint": "10.13.0",
-		"eslint-config-prettier": "10.1.8",
+		"eslint": "10.17.0",
+		"eslint-config-prettier": "10.2.0",
 		"fs-extra": "11.4.1",
-		"globals": "17.13.0",
+		"globals": "17.15.0",
 		"mini-css-extract-plugin": "2.10.2",
-		"minimizer-webpack-plugin": "5.13.1",
-		"postcss": "8.5.31",
-		"prettier": "3.9.10",
-		"sass": "1.106.1",
-		"sass-loader": "17.0.1",
-		"stylelint": "18.0.0",
+		"minimizer-webpack-plugin": "5.16.2",
+		"postcss": "8.5.35",
+		"prettier": "3.10.3",
+		"sass": "1.109.0",
+		"sass-loader": "17.2.0",
+		"stylelint": "18.2.0",
 		"stylelint-config-standard-scss": "18.0.0",
 		"ts-loader": "9.6.2",
 		"typescript": "6.0.3",
-		"typescript-eslint": "8.72.0",
-		"webpack": "5.112.2",
-		"webpack-cli": "7.2.3",
-		"webpack-dev-server": "6.1.0"
+		"typescript-eslint": "8.76.0",
+		"webpack": "5.114.1",
+		"webpack-cli": "7.3.3",
+		"webpack-dev-server": "6.4.1"
 	},
 	"dependenciesMeta": {
 		"@parcel/watcher": {
 			"built": true
 		}
 	},
-	"packageManager": "yarn@4.18.1"
+	"packageManager": "yarn@4.19.0"
 }

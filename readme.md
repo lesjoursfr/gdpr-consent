@@ -108,20 +108,20 @@ You can change the style of the banner with these variables.
 ```scss
 @use "node_modules/gdpr-consent/src/css/gdpr-consent" with (
 	/* Override GDPR Consent variables */
-		$gdprcst-font-family-title: (
-			"Archer SSm A",
-			"Archer SSm B",
-			"Helvetica Neue",
-			helvetica,
-			arial,
-			sans-serif
-		),
+	$gdprcst-font-family-title: (
+		"Archer SSm A",
+		"Archer SSm B",
+		"Helvetica Neue",
+		helvetica,
+		arial,
+		sans-serif,
+	),
 	$gdprcst-font-family-text: (
 		"proxima-nova",
 		"Helvetica Neue",
 		helvetica,
 		arial,
-		sans-serif
+		sans-serif,
 	),
 	$gdprcst-color-light: #fff,
 	$gdprcst-color-dark: #414141,
